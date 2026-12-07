@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌆 City Guide Mobile App
 
 A beautiful, modern Flutter application with stunning authentication UI inspired by contemporary design trends.
@@ -346,3 +347,7 @@ Copy these files to your Flutter project:
 ---
 
 **Happy Coding! 🚀**
+=======
+# CityGuideApp
+City Guide is a Flutter-based mobile app that helps users explore cities, discover tourist attractions, restaurants, hotels, and events. It offers secure login, interactive maps, favorites, reviews, ratings, and an admin dashboard, making urban exploration simple, smart, and convenient for everyone.
+>>>>>>> 42d8dad5e797435c6c9a0271e5b883e7ac0d91cd
